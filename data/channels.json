@@ -1,0 +1,181 @@
+{
+  "version": "1.0.0",
+  "lastUpdated": "2026-01-29",
+  "channels": {
+    "official": [
+      {
+        "name": "Claude.ai",
+        "url": "https://claude.ai",
+        "models": ["Sonnet 4.5"],
+        "freeTier": "~20-30 messages/day",
+        "paidPlans": ["Pro $20/mo", "Max $100-200/mo"],
+        "creditCard": false,
+        "vpnNeeded": "some regions",
+        "status": "verified",
+        "lastVerified": "2026-01-29"
+      },
+      {
+        "name": "Anthropic API",
+        "url": "https://console.anthropic.com",
+        "models": ["Opus 4.5", "Sonnet 4.5", "Haiku 4.5"],
+        "freeTier": "$5 credit (new users)",
+        "creditCard": true,
+        "vpnNeeded": "some regions",
+        "status": "verified",
+        "lastVerified": "2026-01-29"
+      }
+    ],
+    "chatPlatforms": [
+      {
+        "name": "Poe",
+        "url": "https://poe.com",
+        "models": ["Opus 4.5", "Sonnet 4.5", "Haiku 4.5"],
+        "freeTier": "3000 points/month",
+        "creditCard": false,
+        "vpnNeeded": "partial",
+        "status": "verified",
+        "lastVerified": "2026-01-29"
+      },
+      {
+        "name": "OpenRouter",
+        "url": "https://openrouter.ai",
+        "models": ["All Claude models"],
+        "freeTier": "Limited free models",
+        "creditCard": false,
+        "vpnNeeded": "maybe",
+        "status": "verified",
+        "lastVerified": "2026-01-29"
+      },
+      {
+        "name": "Perplexity",
+        "url": "https://perplexity.ai",
+        "models": ["Claude Pro"],
+        "freeTier": "5 Pro searches/day",
+        "creditCard": false,
+        "vpnNeeded": "maybe",
+        "status": "verified",
+        "lastVerified": "2026-01-29"
+      },
+      {
+        "name": "DuckDuckGo AI Chat",
+        "url": "https://duckduckgo.com/?q=DuckDuckGo+AI+Chat&ia=chat",
+        "models": ["Claude 3 Haiku"],
+        "freeTier": "Daily limit",
+        "creditCard": false,
+        "vpnNeeded": false,
+        "status": "verified",
+        "lastVerified": "2026-01-29"
+      }
+    ],
+    "codingTools": [
+      {
+        "name": "Cursor",
+        "url": "https://cursor.com",
+        "models": ["Sonnet 4.5"],
+        "freeTier": "50 slow requests/month",
+        "creditCard": false,
+        "vpnNeeded": false,
+        "chinaAccess": true,
+        "status": "verified",
+        "lastVerified": "2026-01-29"
+      },
+      {
+        "name": "Rovo Dev CLI",
+        "url": "https://www.atlassian.com/rovo",
+        "models": ["Sonnet 4"],
+        "freeTier": "5M tokens/day (beta)",
+        "creditCard": false,
+        "vpnNeeded": false,
+        "status": "verified",
+        "lastVerified": "2026-01-29"
+      },
+      {
+        "name": "GitHub Copilot",
+        "url": "https://github.com/features/copilot",
+        "models": ["Claude Opus 3.5"],
+        "freeTier": "50 chats + 2000 completions/month",
+        "creditCard": false,
+        "vpnNeeded": false,
+        "status": "verified",
+        "lastVerified": "2026-01-29"
+      },
+      {
+        "name": "Windsurf",
+        "url": "https://windsurf.com",
+        "models": ["Claude models"],
+        "freeTier": "25 credits/month",
+        "creditCard": true,
+        "vpnNeeded": false,
+        "status": "verified",
+        "lastVerified": "2026-01-29"
+      },
+      {
+        "name": "Trae",
+        "url": "https://trae.ai",
+        "models": ["Sonnet 4"],
+        "freeTier": "10 fast + 50 slow/month",
+        "creditCard": false,
+        "vpnNeeded": false,
+        "chinaAccess": true,
+        "status": "verified",
+        "lastVerified": "2026-01-29"
+      },
+      {
+        "name": "AWS Kiro",
+        "url": "https://kiro.dev",
+        "models": ["Sonnet 4"],
+        "freeTier": "50 credits/month + 500 welcome",
+        "creditCard": false,
+        "vpnNeeded": false,
+        "status": "verified",
+        "lastVerified": "2026-01-29"
+      }
+    ],
+    "apiProviders": [
+      {
+        "name": "Amazon Bedrock",
+        "url": "https://aws.amazon.com/bedrock/claude/",
+        "models": ["All Claude models"],
+        "freeTier": "AWS Free Tier",
+        "creditCard": true,
+        "status": "verified",
+        "lastVerified": "2026-01-29"
+      },
+      {
+        "name": "Google Vertex AI",
+        "url": "https://cloud.google.com/vertex-ai",
+        "models": ["All Claude models"],
+        "freeTier": "$300 GCP credit",
+        "creditCard": true,
+        "status": "verified",
+        "lastVerified": "2026-01-29"
+      }
+    ],
+    "specialOffers": [
+      {
+        "name": "GitHub Student Pack",
+        "url": "https://education.github.com/pack",
+        "benefit": "Copilot Pro free",
+        "eligibility": "Students",
+        "status": "verified",
+        "lastVerified": "2026-01-29"
+      },
+      {
+        "name": "AWS Activate",
+        "url": "https://aws.amazon.com/activate/",
+        "benefit": "Up to $100K credits",
+        "eligibility": "Startups",
+        "status": "verified",
+        "lastVerified": "2026-01-29"
+      },
+      {
+        "name": "Google for Startups",
+        "url": "https://cloud.google.com/startup",
+        "benefit": "Up to $200K credits",
+        "eligibility": "Startups",
+        "status": "verified",
+        "lastVerified": "2026-01-29"
+      }
+    ]
+  }
+}
